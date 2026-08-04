@@ -5,7 +5,7 @@ fecha_inicio:
 estado: ACTIVE
 responsable:
 perfil: LIGERO
-mbpds_version: 0.4
+mbpds_version: 0.5
 cliente_externo: no
 ---
 

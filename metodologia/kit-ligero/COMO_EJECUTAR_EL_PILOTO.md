@@ -4,7 +4,7 @@ title: Cómo ejecutar el piloto Ligero de MB-PDS
 version: 1.0
 status: ACTIVE
 owner: Juan Carlos Carrasco Silva — propietario metodológico
-mbpds_version: 0.4
+mbpds_version: 0.5
 date: 2026-08-04
 ---
 
@@ -40,7 +40,7 @@ Uno real, acotado y reversible, que ibas a hacer de todas formas.
 
 ## Antes de empezar — tres cosas, una sola vez
 
-1. **Congela la hoja de métricas.** `MB-PDS_Pilot_Metrics_Baseline_v1.0.md`, con línea base y umbrales. Después de la fecha de congelamiento, cambiar un umbral requiere Change Request. Si no tienes línea base para alguna métrica, declara una estimación documentada con su método — pero declárala **antes**.
+1. **Congela la hoja de métricas.** `metodologia/METRICAS_PILOTO.md`, con línea base y umbrales. Después de la fecha de congelamiento, cambiar un umbral requiere Change Request. Si no tienes línea base para alguna métrica, declara una estimación documentada con su método — pero declárala **antes**.
 2. **Designa evaluador.** Una persona de un equipo distinto al que ejecuta el piloto. Con umbrales preregistrados su papel es verificar la medición, no interpretarla, así que el listón es bajo.
 3. **Congela la versión de la fuente conceptual** que sirve de patrón. Durante el piloto, lo que aprendas no la modifica: se acumula y se aplica después. Si no, MB-PDS se valida contra un blanco que él mismo está moviendo.
 

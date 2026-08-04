@@ -4,7 +4,7 @@ title: MB-PDS — Declaración de inicio de piloto
 version: 1.0
 status: FROZEN_PENDING_PROJECT
 propietario_metodologico: Juan Carlos Carrasco Silva
-mbpds_version: 0.4
+mbpds_version: 0.5
 date: 2026-08-04
 ---
 
@@ -19,7 +19,7 @@ Esta declaración tiene **dos momentos**, y separarlos es deliberado:
 
 Separarlos importa porque **el umbral congelado antes de conocer el proyecto no puede acomodarse a él**. Si se fijara al elegir el proyecto, la tentación de ajustarlo a lo que ese proyecto va a dar es inevitable, y el criterio dejaría de poder fallar.
 
-MB-PDS v0.4 quedará **habilitada para uso de pruebas** al completar §5. No queda declarada obligatoria en ningún caso: eso requiere además la revisión por dos personas de equipos distintos.
+MB-PDS quedará **habilitada para uso de pruebas** al completar §5. No queda declarada obligatoria en ningún caso: eso requiere además la revisión por dos personas de equipos distintos.
 
 ---
 
@@ -27,7 +27,7 @@ MB-PDS v0.4 quedará **habilitada para uso de pruebas** al completar §5. No que
 
 | Objeto | Taxonomía | Estado |
 |---|---|---|
-| El documento `MB-PDS_Proposed_v0.4.md` | Documental (§11.7) | `REVIEW_CANDIDATE` — no cambia durante el piloto |
+| El documento `metodologia/MB-PDS.md` | Documental (§11.7) | `REVIEW_CANDIDATE` — no cambia durante el piloto |
 | MB-PDS como iniciativa sometida a sí misma | Estado de proyecto (§12.2) | **`PILOT`** — pasa a este estado al firmar |
 
 Ambos son correctos a la vez y no se contradicen: el documento sigue siendo candidato mientras la iniciativa que lo valida está en piloto. Es la misma distinción que MB-PDS exige a cualquier proyecto.
@@ -129,7 +129,7 @@ Detener es un resultado, no un fracaso:
 ## 7. Qué NO habilita esta declaración
 
 - No declara MB-PDS obligatoria. Eso requiere la revisión por dos personas de equipos distintos (§16.4).
-- No convierte v0.4 en normativa. Sigue siendo `REVIEW_CANDIDATE`.
+- No convierte esta versión en normativa. Sigue siendo `REVIEW_CANDIDATE`.
 - No obliga a ningún otro proyecto de la agencia a usarla.
 
 ---
@@ -152,6 +152,6 @@ Elegir el proyecto piloto y completar §5 con proyecto, responsable, revisor de 
 
 Después:
 
-1. Copiar `PILOTO_LIGERO_KIT/` a donde viva el proyecto.
+1. Copiar `metodologia/kit-ligero/` a donde viva el proyecto.
 2. Abrir `PROJECT.md`, completar clasificación, definición y alcance, y marcar las diez casillas de elevadores.
 3. Cerrar G1 con un revisor que no vaya a implementar, anotando los minutos que tardó.

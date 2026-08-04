@@ -95,4 +95,4 @@ Sale con código 0 si está limpio y 1 si no.
 
 MB-PDS pasa a `VALIDATED DRAFT` al cerrar su primer piloto, y a normativa en v1.0. Lo que falta para eso está en `metodologia/ESTADO.md`.
 
-**Advertencia honesta sobre el estado.** El estándar técnico está en uso real. MB-PDS no se ha usado nunca en un proyecto: veintinueve documentos y cero proyectos ejecutados bajo la metodología. Lo siguiente que aporte valor no es otro documento — es la primera persona que lo use y diga qué le sobró.
+**Advertencia honesta sobre el estado.** El estándar técnico está en uso real. MB-PDS no se ha usado nunca en un proyecto: veintiocho documentos y cero proyectos ejecutados bajo la metodología. Lo siguiente que aporte valor no es otro documento — es la primera persona que lo use y diga qué le sobró.

@@ -1112,7 +1112,8 @@ PROJECT_ROOT/
 | Elemento | Formato | Ejemplo |
 |---|---|---|
 | Proyecto | `PROJECT_CODE` | `FINOS`, `PRIMEOPS`, `DBRAIN`, `MBHUB` |
-| Documento | `PROJECTCODE_NOMBRE_vMAJOR.MINOR_ESTADO.md` | `FINOS_ARCHITECTURE_v0.3_REVIEW_CANDIDATE.md` |
+| Documento **fuera de control de versiones** | `PROJECTCODE_NOMBRE_vMAJOR.MINOR_ESTADO.md` | `FINOS_ARCHITECTURE_v0.3_REVIEW_CANDIDATE.md` |
+| Documento **en un repositorio git** | Nombre estable, sin versión | `ARCHITECTURE.md` |
 | Registro | `PROJECTCODE-TIPO-AÑO-SECUENCIA` | `FINOS-DEC-2026-0001` |
 | Módulo | `DOMINIO-SECUENCIA` | `CORE-01`, `FIN-03` |
 | Contrato | `PROVEEDOR.CONTRATO.VERSION` | `finance-os.invoice-issued.v1` |
@@ -1120,6 +1121,8 @@ PROJECT_ROOT/
 Tipos de identificador: `DEC`, `ADR`, `RISK`, `DEBT`, `CHANGE`, `GATE`, `INC`, `ISSUE`, `REL`, `PILOT`, `EXC`, `REQ`, `US`, `TEST`, `GRANT`.
 
 **Versionado.** Semantic Versioning para contratos, APIs, eventos y código. Para documentos: `v0.x` en definición y validación, `v1.0` para la primera versión estable, incremento menor para cambios compatibles y mayor para cambios estructurales.
+
+**Dónde vive la versión.** Fuera de un repositorio, en el nombre del archivo, porque no hay otro sitio. **Dentro de un repositorio git, en el front matter y en la etiqueta** — nunca en el nombre. Un nombre con versión obliga a renombrar el archivo en cada incremento, lo que rompe todos los enlaces que apuntaban a él y convierte el diff en un borrado más un alta, perdiendo la historia de la línea. El historial lo lleva git, y lo lleva mejor que una carpeta de versiones anteriores.
 
 ## 11.7 Metadatos
 
@@ -1426,7 +1429,7 @@ MB-PDS se somete a sus propias reglas. En particular:
 
 ### Métricas
 
-Cinco métricas instrumentables, una por hipótesis. **La línea base y el umbral se declaran antes de iniciar el piloto**; una línea base retrospectiva no es línea base. Detalle en `MB-PDS_Pilot_Metrics_Baseline.md`.
+Cinco métricas instrumentables, una por hipótesis. **La línea base y el umbral se declaran antes de iniciar el piloto**; una línea base retrospectiva no es línea base. Detalle en `metodologia/METRICAS_PILOTO.md`.
 
 | Hipótesis | Métrica |
 |---|---|
@@ -3415,7 +3418,7 @@ Obligatorio en todo proyecto (§15.8). Se entrega al cierre y alimenta el backlo
 
 # Cierre del documento
 
-MB-PDS v0.3 queda en estado documental `REVIEW_CANDIDATE`. Alcanzará el hito de versión `VALIDATED DRAFT` al completarse el piloto Ligero (§14.7).
+Esta versión queda en estado documental `REVIEW_CANDIDATE`. Alcanzará el hito de versión `VALIDATED DRAFT` al completarse el piloto Ligero (§14.7).
 
 **Antes de declarar esta versión obligatoria:**
 

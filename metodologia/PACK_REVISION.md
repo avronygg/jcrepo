@@ -26,7 +26,7 @@ Una metodología obligatoria redactada sin quienes deben aplicarla tiende a cump
 
 Solo esto:
 
-**`MB-PDS_Proposed_v0.4.md`, Parte I, secciones 1 a 17.** Unas 25 páginas. Para de leer al llegar a "PARTE II — ANEXOS NORMATIVOS".
+**`metodologia/MB-PDS.md`, Parte I, secciones 1 a 17.** Unas 25 páginas. Para de leer al llegar a "PARTE II — ANEXOS NORMATIVOS".
 
 Si trabajas con clientes externos, añade el **Anexo I**. Son cuatro páginas más y es la parte con menos rodaje.
 

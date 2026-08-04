@@ -4,7 +4,7 @@ project_code:
 cliente:
 contrato_referencia:
 responsable:
-mbpds_version: 0.4
+mbpds_version: 0.5
 ---
 
 # Addendum de cliente externo

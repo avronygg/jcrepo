@@ -21,7 +21,7 @@ language: es-CL
 
 **Estado actual:** `REVIEW_CANDIDATE`
 
-MB-PDS es la base obligatoria para el inicio de todo desarrollo de la agencia, incluido el trabajo para clientes externos, con verificación en gates (CR-001). **No es todavía normativa activa.** Alcanzará `VALIDATED DRAFT` cuando se complete el piloto Ligero, y `ACTIVE / NORMATIVE` cuando se cumplan las condiciones de v1.0 (§14.6).
+MB-PDS es la base obligatoria para el inicio de todo desarrollo de la agencia, incluido el trabajo para clientes externos, con verificación en gates (CR-001). **No es todavía normativa activa.** Alcanzará `VALIDATED DRAFT` cuando se complete el piloto Ligero, y `ACTIVE / NORMATIVE` cuando se cumplan las condiciones de v1.0 (§14.7).
 
 **Versión 0.5.** El Anexo H define cómo convive MB-PDS con el Estándar Técnico de Agencia y con las especializaciones de producto, sin fusionarlos ni absorberlos: regla de dirección, registro de especializaciones inscritas y tabla de precedencia por materia. Y §9.1 establece que los niveles de autonomía A0–A4 son un techo, no una concesión, de modo que un estándar de rango superior puede bajarlo sin generar contradicción.
 
@@ -1095,7 +1095,7 @@ PROJECT_ROOT/
 
 `02_ARCHITECTURE/CONTRACTS/` es la **única** ubicación canónica de contratos. `MODULES/<module_id>/` soporta múltiples módulos por proyecto.
 
-**Proyectos Ligeros** pueden usar cuatro archivos:
+**Proyectos Ligeros** pueden usar cuatro archivos, más el addendum de cliente cuando lo haya:
 
 ```text
 PROJECT_ROOT/
@@ -1261,7 +1261,7 @@ Valores por defecto, ajustables por proyecto en el `SUPPORT_MODEL.md`:
 
 | Severidad | Descripción | Primera respuesta objetivo | Responsable | Postmortem |
 |---|---|---|---|---|
-| **SEV-1** | Interrupción crítica, pérdida o exposición material, impacto amplio | Inmediata, sin ventana horaria | Responsable operativo, con Decision Owner informado | Obligatorio |
+| **SEV-1** | Interrupción crítica, pérdida o exposición material, impacto amplio | Inmediata **si hay turno declarado** con responsable primario y respaldo. Sin turno declarado, dentro de un horario extendido explícito (DEC-151) | Responsable operativo, con Decision Owner informado | Obligatorio |
 | **SEV-2** | Función crítica degradada o riesgo alto con alcance limitado | Mismo día hábil | Responsable operativo | Obligatorio |
 | **SEV-3** | Impacto moderado, workaround disponible | Siguiente día hábil | Soporte | Opcional |
 | **SEV-4** | Impacto bajo o cosmético | Siguiente ciclo de trabajo | Soporte | No |
@@ -1298,6 +1298,7 @@ Todas las taxonomías de estado de MB-PDS, en un solo lugar. Los estados no se i
 | Estado de gate | §7.2 | Cada instancia de gate, con su alcance |
 | Estado de decisión | §12.5 | DEC y ADR |
 | Estado de elemento de backlog | §12.3 | Ítems del backlog |
+| Hito de versión de MB-PDS | §14.7 | La metodología como documento. `VALIDATED DRAFT` y `ACTIVE / NORMATIVE` son **hitos**, no estados documentales: el `status` del archivo sigue siendo uno de §11.7 |
 | Estado de deuda | §12.5 | Ítems del Debt Register |
 | Resultado de prueba | §10.5 | Ejecuciones de prueba |
 | Estado documental | §11.7 | Documentos: `DRAFT` · `REVIEW_CANDIDATE` · `APPROVED` · `ACTIVE` · `SUPERSEDED` · `DEPRECATED` · `ARCHIVED` |
@@ -1443,7 +1444,7 @@ Cada hipótesis se clasifica como soportada, parcialmente soportada, no soportad
 
 ### Secuencia
 
-Piloto **Ligero primero y en solitario**. Su resultado calibra volumen y overhead antes de comprometer los siguientes. Después Estándar. Después Profundo. Las tres validaciones siguen siendo requisito de v1.0.
+Se **recomienda arrancar por el Ligero**: su resultado calibra volumen y overhead antes de comprometer los siguientes. Los tres pueden ejecutarse en paralelo si cada uno lo lleva un equipo distinto (DEC-149). Las tres validaciones siguen siendo requisito de v1.0.
 
 ### Evaluador
 
@@ -1557,7 +1558,7 @@ Se entrega al cerrar el proyecto y alimenta el backlog de la siguiente versión.
 En este orden, y nada más:
 
 1. **`MB-PDS_AGENT_BRIEF`** (P15) — una página. Sirve igual para personas que para agentes.
-2. **Parte I, núcleo normativo** — secciones 1 a 15.
+2. **Parte I, núcleo normativo** — secciones 1 a 17.
 3. El **anexo** correspondiente a su área de trabajo, cuando lo necesite.
 4. Las **plantillas** de los artefactos que vaya a producir, en el momento de producirlos.
 
@@ -2023,7 +2024,7 @@ Leyenda: `O` obligatorio · `C` condicional · `N` normalmente no requerido.
 | Migración | C | O | O | Obligatorio siempre que exista migración, en cualquier perfil |
 | Backup y restauración | C | O | O | Obligatorio con datos persistentes propios |
 | Rollback | C | O | O | Ensayado al menos una vez antes del primer G8 en Estándar y Profundo |
-| Accesibilidad | C | O | O | Según C.12 y el estándar de referencia de D.7 |
+| Accesibilidad | C | O | O | Según D.7 y el gate de accesibilidad de §7.8 |
 | Exploratoria | O | O | O | Siempre, con alcance proporcional |
 
 **Prueba mínima no negociable.** Toda capacidad tiene al menos criterio de aceptación, caso normal, caso de error relevante y evidencia de resultado.

@@ -214,7 +214,7 @@ Las acciones que modifican datos responden de inmediato en la interfaz y se conf
 
 **La Regla del Sin Rebote.** No se usa easing con rebote ni elástico. Los objetos reales desaceleran, no rebotan.
 
-**La Regla de Transform y Opacity.** Solo se animan `transform` y `opacity`. Nunca `width`, `height`, `padding` ni `margin`. Cualquier excepción se documenta en el archivo del proyecto, con su motivo y su alcance.
+**La Regla de Transform y Opacity.** Solo se animan `transform` y `opacity`. Nunca `width`, `height`, `padding` ni `margin`. Cualquier excepción se documenta en el archivo del proyecto, con su motivo, su alcance y su **vigencia**. Una excepción sin condición de término es una regla nueva escrita en el lugar equivocado (§12.6 de MB-PDS).
 
 **La Regla del Espacio Reservado.** El contenido que va a llegar tiene su espacio reservado desde el principio. Ningún elemento empuja a otro al cargarse.
 

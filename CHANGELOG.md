@@ -19,7 +19,7 @@ Primera versión en repositorio.
 ### Cambiado
 
 - **MB-PDS pasa a v0.5.** El Anexo H.6 registra dos niveles de especialización —agencia y producto— con regla de cascada y regla de promoción. H.7 separa la fila de diseño en forma y marca. Decisión DEC-156, solicitud de cambio CR-003.
-- **Nombres de archivo estables.** `MB-PDS_Proposed_v0.4.md` pasa a `metodologia/MB-PDS.md`. En git, un nombre con versión rompe los enlaces en cada bump y convierte el diff en borrado más alta.
+- **Nombres de archivo estables.** `MB-PDS_Proposed_v0.4.md` pasa a `metodologia/MB-PDS.md`. En git, un nombre con versión rompe los enlaces en cada bump y convierte el diff en un borrado más un alta, perdiendo la historia de la línea.
 - **Estructura por función**, no por número: `tecnico/`, `metodologia/`, `especializaciones/`, `herramientas/`, `proceso/`.
 
 ### Eliminado

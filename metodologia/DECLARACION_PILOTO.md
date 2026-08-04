@@ -2,7 +2,7 @@
 document_id: MB-PDS-DECLARACION-PILOTO
 title: MB-PDS — Declaración de inicio de piloto
 version: 1.0
-status: FROZEN_PENDING_PROJECT
+status: DRAFT
 propietario_metodologico: Juan Carlos Carrasco Silva
 mbpds_version: 0.5
 date: 2026-08-04
@@ -40,7 +40,12 @@ Al cerrar el piloto Ligero con resultado favorable, el documento pasa a `VALIDAT
 
 DEC-132 exige umbrales declarados **antes** de empezar. Un umbral fijado después de ver el resultado no es un umbral, es una racionalización.
 
-Este primer piloto **establece líneas base** en lugar de compararse contra ellas, porque no existen datos previos. Eso es legítimo siempre que haya **al menos un criterio que pueda fallar**, y aquí lo hay: M4.
+Este primer piloto **establece líneas base** en lugar de compararse contra ellas, porque no existen datos previos.
+
+> **Excepción metodológica registrada — EXC-2026-0001.**
+> §14.6 y DEC-132 exigen línea base declarada antes de iniciar. **Motivo:** no existen datos previos; una línea base inventada sería peor que ninguna. **Alcance:** solo este primer piloto Ligero, y solo las métricas M1, M2, M3 y M5. **Vigencia:** se extingue al cerrar este piloto; los pilotos Estándar y Profundo comparan contra las líneas base que este produzca. **Compensación:** M4 conserva umbral preregistrado y es el único criterio que puede hacer fracasar el piloto, de modo que el resultado sigue pudiendo fallar. **Aprueba:** propietario metodológico.
+
+Establecer líneas base es legítimo siempre que haya **al menos un criterio que pueda fallar**, y aquí lo hay: M4.
 
 ### M4 — Overhead metodológico · CRITERIO FALSIFICABLE
 
@@ -51,7 +56,7 @@ Horas de trabajo estrictamente metodológico dividido por horas totales del proy
 | Umbral propuesto | **10 %** |
 | Fundamento | §5.10 fija el overhead de un proyecto Ligero en "horas, no días". En un proyecto de una semana —unas 40 horas— el 10 % son 4 horas. Superarlo significa que el perfil Ligero está sobredimensionado |
 | Qué pasa si se supera | H4 queda `NO SOPORTADA`. Se abre observación metodológica sobre el perfil Ligero, no sobre el equipo |
-| **Umbral congelado** | **10 %** — fijado el 2026-08-04. Modificarlo requiere Change Request con motivo registrado |
+| **Umbral congelado** | **10 %** — fijado el 2026-08-04 y registrado en `metodologia/METRICAS_PILOTO.md`, que es su fuente canónica. Modificarlo requiere Change Request con motivo registrado |
 
 **Este es el único criterio que puede hacer fracasar el piloto.** Los demás recogen datos.
 

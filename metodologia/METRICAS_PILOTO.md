@@ -2,7 +2,7 @@
 document_id: MB-PDS-PILOT-METRICS-BASELINE
 title: MB-PDS — Métricas del piloto y línea base
 version: 1.0
-status: PENDING_BASELINE
+status: DRAFT
 owner: JC / Main Brain
 decision_basis: MBPDS-DEC-131, MBPDS-DEC-132
 date: 2026-08-04
@@ -101,7 +101,7 @@ Una por hipótesis. Cinco, no veinte: una métrica que nadie instrumenta no mide
 | | Valor |
 |---|---|
 | Referencia indicativa §5.10, Ligero | Horas, no días |
-| Umbral acordado para el piloto Ligero | _____ % del total |
+| Umbral acordado para el piloto Ligero | **10 % del total** — congelado el 2026-08-04. Modificarlo requiere Change Request con motivo registrado |
 
 **Umbral de éxito.** H4 *soportada* si el overhead observado es **igual o menor** al umbral acordado. Si lo supera, H4 es *no soportada* y se abre una observación metodológica: es señal de sobrearquitectura, no de indisciplina del equipo.
 

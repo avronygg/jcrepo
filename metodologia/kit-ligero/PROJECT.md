@@ -25,7 +25,7 @@ cliente_externo: no
 | Perfil propuesto | LIGERO |
 | Perfil aprobado | |
 | Dimensiones dominantes | |
-| Autonomía de agentes concedida | A0 / A1 / A2 · ambiente: |
+| Autonomía de agentes concedida | A0 / A1 · A2 requiere autorización explícita y registrada (§0b del estándar técnico) · ambiente: |
 | Controles especializados | |
 | Motivo de la clasificación | |
 | Fecha / Responsable | |
@@ -144,6 +144,10 @@ cliente_externo: no
 |---|---|---|---|---:|---|---|
 | **G1 Definición — BLOQUEANTE** | proyecto | | | | | |
 | Checkpoint Ready | | | | | | |
+| G2 Arquitectura | | | | | | |
+| G3.a Datos y seguridad — diseño | | | | | | |
+| G3.c Datos y seguridad — evidencia | | | | | | |
+| G4 Foundation | | | | | | |
 | G5 Funcional | | | | | | |
 | **G6 Validación — BLOQUEANTE** | | | | | | |
 | G-ACC Aceptación cliente | | | | | | |
@@ -155,8 +159,9 @@ cliente_externo: no
 > **G-ACC** solo si hay cliente externo. Es bloqueante y va antes de G8.
 > Un gate bloqueante no se aprueba porque el documento exista, sino porque la **evidencia** existe.
 
-Resultados posibles: `APPROVED` · `APPROVED_WITH_CONDITIONS` · `REWORK_REQUIRED` · `EXPERIMENT_REQUIRED` · `PAUSED` · `REJECTED` · `BUSINESS_DECISION_REQUIRED` · `SPECIALIST_REVIEW_REQUIRED` · `REOPENED`
+Resultados posibles: **los de §7.2 de MB-PDS**, que es su fuente canónica única. No se repiten aquí para que no diverjan.
 
+> G2, G3.a, G3.c y G4 son condicionales en Ligero: obligatorios si hay integración, datos propios, permisos, secretos, repositorio o despliegue propio. Marca «no aplica — motivo» si no es el caso; no borres la fila. Fuente canónica: §7.7.
 > G8 y G9 solo si el proyecto se despliega y queda en operación con usuarios.
 
 ---

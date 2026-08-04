@@ -69,7 +69,7 @@ La quinta pregunta es obligatoria y es el único control contra la deriva silenc
 
 **Qué se descartó.** Adoptar los niveles A2 y A3 de MB-PDS tal como están escritos. No porque estén mal —son razonables para un equipo técnico— sino porque este equipo no es ese.
 
-**¿Contradice MB-PDS?** Sí, y es **más estricta**. Válido sin requisitos adicionales: MB-PDS §9.1 define A0–A4 como un techo que cualquier regla de rango superior puede bajar. Ver DEC-155 de MB-PDS.
+**¿Contradice MB-PDS?** **No.** Bajar el techo de autonomía no constituye contradicción ni requiere excepción registrada: MB-PDS §9.1 define A0–A4 como un techo que cualquier regla de rango superior puede bajar, y DEC-155 lo dice de forma expresa. Ver §0b de `ESTANDAR.md`.
 
 ---
 

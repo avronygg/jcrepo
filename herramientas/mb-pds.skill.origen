@@ -1,0 +1,7 @@
+59c88b04b083c55a12c19ff6dfbb5d6ba86edcbc020937a9a8e5b31d79e95674
+# sha256 de metodologia/MB-PDS.md en el momento de empaquetar la skill.
+# La skill es un ARTEFACTO DERIVADO: sus references/ contienen texto de MB-PDS
+# para poder funcionar en sesiones que no tienen el repositorio delante.
+# Si MB-PDS.md cambia y la skill no se regenera, la skill miente.
+# El job "skill" de .github/workflows/validar.yml falla cuando esto ocurre.
+# Para regenerar: empaquetar la skill de nuevo y actualizar la primera línea.

@@ -167,7 +167,7 @@ Dos formas válidas, y la elección se registra como decisión del proyecto:
 
 **Dos proyectos de base de datos: producción y pruebas.** En Vercel, las variables de producción apuntan al primero, y las de vista previa y desarrollo al segundo. Las migraciones se prueban siempre en el de pruebas antes de tocar producción.
 
-**Nunca se copian datos reales de clientes al entorno de pruebas.** Los datos de prueba se generan ficticios. Es una de las infracciones más comunes de la Ley 21.719 y una de las más fáciles de cometer sin darse cuenta.
+**Los datos de prueba se generan ficticios.** Los seis controles del Anexo C.7 de MB-PDS rigen cualquier excepción; **en esta agencia no se autoriza ninguna**, lo que es más estricto que MB-PDS y por tanto válido. Copiar datos reales al entorno de pruebas es una de las infracciones más comunes de la Ley 21.719 y de las más fáciles de cometer sin darse cuenta.
 
 ---
 
@@ -192,9 +192,9 @@ Dos formas válidas, y la elección se registra como decisión del proyecto:
 - **Cabeceras de seguridad.** HTTPS siempre, más HSTS, CSP, `X-Content-Type-Options` y equivalentes.
 - **Secretos nunca en el código ni en el repositorio.** Variables de entorno o gestor de secretos, con rotación periódica.
 - **Límite de tasa** en endpoints públicos y en el ingreso, contra fuerza bruta.
-- **Registro de auditoría** de acciones sensibles: quién hizo qué y cuándo. Es también requisito legal (§5).
-- **Escaneo de dependencias en CI.** No se integra con vulnerabilidades críticas abiertas.
-- **Respaldos automáticos** con prueba periódica de restauración. Un respaldo que nunca se restauró no es un respaldo, es una suposición.
+- **Registro de auditoría** de acciones sensibles, **con los campos que exige el Anexo C.9 de MB-PDS** — actor y su tipo, recurso, cliente, origen, resultado e identificador de correlación. Es también requisito legal (§5).
+- **Escaneo de dependencias en CI.** No se integra con vulnerabilidades de severidad **alta o crítica** abiertas, conforme al control de G6 del Anexo F.4 de MB-PDS.
+- **Respaldos automáticos** con prueba de restauración, **con la frecuencia proporcional que fija el Anexo E.6 de MB-PDS** según la criticidad, y los RPO y RTO que ese anexo exige. Un respaldo que nunca se restauró no es un respaldo, es una suposición.
 
 ---
 
@@ -260,7 +260,7 @@ La profundidad exigible por perfil la fija MB-PDS en su Anexo D.4. Este document
 ## 10. Integración y despliegue continuos
 
 - **GitHub Actions** corre la verificación en cada push: lint, tipos y pruebas. Nada se integra en rojo.
-- **Vercel** hace build y despliegue automáticos: cada push a la rama principal va a producción, y cada rama genera su propia vista previa.
+- **Vercel** hace build y despliegue automáticos. Cada rama genera su propia **vista previa**, y la rama principal genera el candidato de producción. **La promoción a producción es manual**, después del GO/NO-GO de G8 emitido por una persona con autoridad de release (§15.2 y Anexo E.4 de MB-PDS). Un push que publica solo porque llegó a la rama principal salta el único gate bloqueante que protege producción.
 - Variables de entorno en Vercel, separadas por entorno.
 - **Despliegues reversibles:** se puede volver a un despliegue anterior de inmediato.
 

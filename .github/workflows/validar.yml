@@ -51,6 +51,29 @@ jobs:
           done
           exit $faltan
 
+  skill:
+    name: La skill está sincronizada con MB-PDS
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Comparar el hash de origen
+        run: |
+          set -e
+          # herramientas/mb-pds.skill es un artefacto derivado: contiene texto
+          # de MB-PDS para funcionar sin el repositorio delante. Si MB-PDS.md
+          # cambia y la skill no se regenera, la skill miente.
+          actual=$(sha256sum metodologia/MB-PDS.md | cut -d' ' -f1)
+          registrado=$(head -1 herramientas/mb-pds.skill.origen)
+          if [ "$actual" != "$registrado" ]; then
+            echo "ERROR: MB-PDS.md cambió y la skill no se ha regenerado."
+            echo "  registrado: $registrado"
+            echo "  actual:     $actual"
+            echo "Regenera herramientas/mb-pds.skill y actualiza la primera"
+            echo "línea de herramientas/mb-pds.skill.origen."
+            exit 1
+          fi
+
   decisiones:
     name: Toda decisión declara si contradice MB-PDS
     runs-on: ubuntu-latest

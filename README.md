@@ -13,11 +13,11 @@ No compiten y no se solapan: uno es el kit, el otro el proceso. Cuando ambos tra
 
 ## Empieza aquí
 
-**Voy a empezar un proyecto.** Lee `metodologia/MB-PDS.md` hasta la sección 15 —unas 25 páginas—, copia `metodologia/kit-ligero/` a la carpeta de tu proyecto, y añade este repositorio como submódulo.
+**Voy a empezar un proyecto.** Lee `metodologia/MB-PDS.md`, Parte I completa, secciones 1 a 17 —unas 25 páginas—, copia `metodologia/kit-ligero/` a la carpeta de tu proyecto, y añade este repositorio como submódulo.
 
 **Voy a escribir código.** `tecnico/ESTANDAR.md` y `tecnico/DISENO.md`. Los importas desde el `CLAUDE.md` de tu proyecto; no hace falta que los leas de corrido.
 
-**Voy a verificar un gate.** `metodologia/MB-PDS.md` hasta §15, más el checklist del gate concreto en su Parte III.
+**Voy a verificar un gate.** `metodologia/MB-PDS.md`, Parte I, más el checklist del gate concreto en su Parte III.
 
 **Voy a trabajar en Main Brain.** Lo anterior más `especializaciones/main-brain.md`.
 
@@ -55,7 +55,7 @@ git submodule update --remote standards
 | `tecnico/` | El estándar técnico, el sistema de diseño, sus decisiones y los moldes de módulo e historias |
 | `metodologia/` | MB-PDS: el proceso, su registro de decisiones y el kit de arranque del perfil Ligero |
 | `especializaciones/` | Lo que es cierto de un producto concreto y solo de él |
-| `herramientas/` | El validador estructural y la skill instalable |
+| `herramientas/` | El validador estructural y la skill instalable. La skill es un **artefacto derivado** de MB-PDS: lleva su texto dentro para funcionar en sesiones sin el repositorio delante, y la CI falla si se desincroniza |
 | `proceso/` | Cómo se llegó hasta aquí. Se consulta para entender por qué algo es como es, no para saber qué hacer |
 
 ---
@@ -74,7 +74,7 @@ git submodule update --remote standards
 
 ## Verificación automática
 
-Cada pull request ejecuta el validador estructural sobre MB-PDS. Falla si hay referencias a secciones inexistentes, numeración rota, decisiones citadas que no están en el registro o estados fuera de las taxonomías declaradas.
+Cada pull request ejecuta el validador estructural sobre MB-PDS. Falla si hay referencias a secciones inexistentes, numeración rota, duplicados o decisiones citadas que no están en el registro. Avisa —sin bloquear— de estados fuera de las taxonomías declaradas y de artefactos huérfanos.
 
 ```bash
 python3 herramientas/validar.py metodologia/MB-PDS.md --register metodologia/DECISIONES.md

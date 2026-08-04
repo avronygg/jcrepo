@@ -125,6 +125,8 @@ Logotipo completo —cerebro más palabra— por defecto; isotipo solo en espaci
 
 La barra superior que se contrae en píldora al desplazar necesita animar ancho, alto y radio, contra la Regla de Transform y Opacity del estándar de agencia. No hay forma de lograr esa transformación solo con desplazamientos sin deformar el contenido. **Es un único elemento, controlado y aislado; no sienta precedente para ningún otro.**
 
+**Vigencia:** hasta que el navegador permita la transformación solo con `transform`, o hasta que se rediseñe la barra. Se revisa al cerrar cada release mayor. Registrada como decisión 013.
+
 ---
 
 ## 6. Decisiones del producto
@@ -143,6 +145,7 @@ La barra superior que se contrae en píldora al desplazar necesita animar ancho,
 | 010 | Dos proyectos de base de datos: producción y pruebas | No — lo confirma |
 | 011 | Impago: se desactiva, se archiva, nunca se borra | No — lo confirma |
 | 012 | Identidad visual rosa, con un solo gradiente de marca | No — son los valores que §5 declara propios del proyecto |
+| 013 | Excepción a la Regla de Transform y Opacity para la barra que se contrae en píldora | **Sí, y es menos estricta** — excepción registrada con motivo, alcance y vigencia en §5 |
 
 **Ninguna de las doce contradice el estándar de agencia**, lo que era esperable: el estándar se derivó de ellas. La verificación importa para las siguientes.
 

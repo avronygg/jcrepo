@@ -121,7 +121,7 @@ mbpds_version: 0.5
 |---|---|---|---|---|
 | | | | | |
 
-**Resultado G-ACC:** `APPROVED` · `APPROVED_WITH_CONDITIONS` · `REWORK_REQUIRED` · `REJECTED`
+**Resultado G-ACC:** los valores de §7.2 de MB-PDS.
 **Revisor:** __________ **Fecha:** __________
 
 ---

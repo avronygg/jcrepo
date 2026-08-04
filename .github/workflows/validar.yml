@@ -1,0 +1,72 @@
+name: Validar estándares
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  estructura:
+    name: Validación estructural de MB-PDS
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validar MB-PDS contra su registro de decisiones
+        run: |
+          python3 herramientas/validar.py \
+            metodologia/MB-PDS.md \
+            --register metodologia/DECISIONES.md
+
+  enlaces:
+    name: Referencias entre documentos
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Comprobar que los archivos referenciados existen
+        run: |
+          set -e
+          faltan=0
+          for f in \
+            tecnico/ESTANDAR.md \
+            tecnico/DISENO.md \
+            tecnico/DECISIONES.md \
+            tecnico/moldes/CLAUDE.module.md \
+            tecnico/moldes/CLAUDE.stories.md \
+            metodologia/MB-PDS.md \
+            metodologia/DECISIONES.md \
+            metodologia/ESTADO.md \
+            especializaciones/main-brain.md \
+            herramientas/validar.py
+          do
+            if [ ! -f "$f" ]; then
+              echo "FALTA: $f"
+              faltan=1
+            fi
+          done
+          exit $faltan
+
+  decisiones:
+    name: Toda decisión declara si contradice MB-PDS
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verificar la quinta pregunta en las decisiones técnicas
+        run: |
+          set -e
+          # Cada decisión EST-NNN de tecnico/DECISIONES.md debe responder
+          # si contradice MB-PDS. Sin esa respuesta la decisión está incompleta
+          # y la precedencia entre documentos se degrada en silencio.
+          decisiones=$(grep -c '^### EST-' tecnico/DECISIONES.md || true)
+          respuestas=$(grep -c '^\*\*¿Contradice MB-PDS?\*\*' tecnico/DECISIONES.md || true)
+          echo "Decisiones: $decisiones · Con la pregunta respondida: $respuestas"
+          if [ "$decisiones" != "$respuestas" ]; then
+            echo "ERROR: hay decisiones sin declarar si contradicen MB-PDS."
+            exit 1
+          fi

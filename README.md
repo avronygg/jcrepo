@@ -54,7 +54,7 @@ git submodule update --remote standards
 |---|---|
 | `tecnico/` | El estándar técnico, el sistema de diseño, sus decisiones y los moldes de módulo e historias |
 | `metodologia/` | MB-PDS: el proceso, su registro de decisiones y el kit de arranque del perfil Ligero |
-| `especializaciones/` | Lo que es cierto de un producto concreto y solo de él |
+| `especializaciones/` | Lo que es cierto de un producto concreto y solo de él, y cómo ese producto adopta el estándar |
 | `herramientas/` | El validador estructural y la skill instalable. La skill es un **artefacto derivado** de MB-PDS: lleva su texto dentro para funcionar en sesiones sin el repositorio delante, y la CI falla si se desincroniza |
 | `proceso/` | Cómo se llegó hasta aquí. Se consulta para entender por qué algo es como es, no para saber qué hacer |
 
@@ -95,4 +95,4 @@ Sale con código 0 si está limpio y 1 si no.
 
 MB-PDS pasa a `VALIDATED DRAFT` al cerrar su primer piloto, y a normativa en v1.0. Lo que falta para eso está en `metodologia/ESTADO.md`.
 
-**Advertencia honesta sobre el estado.** El estándar técnico está en uso real. MB-PDS no se ha usado nunca en un proyecto: veintiocho documentos y cero proyectos ejecutados bajo la metodología. Lo siguiente que aporte valor no es otro documento — es la primera persona que lo use y diga qué le sobró.
+**Advertencia honesta sobre el estado.** El estándar técnico está en uso real. MB-PDS no se ha usado nunca en un proyecto: veintinueve documentos y cero proyectos ejecutados bajo la metodología. Lo siguiente que aporte valor no es otro documento — es la primera persona que lo use y diga qué le sobró.

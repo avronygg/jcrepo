@@ -73,7 +73,7 @@ standards/     ← submódulo de git: el estándar de agencia
 @standards/especializaciones/main-brain.md
 ```
 
-> **Corrección pendiente.** Antes de esta especialización, el estándar se importaba desde tres rutas distintas en el mismo documento —`@../../docs/01-estandar/`, `@standards/` y `@docs/01-estandar/`— y `CLAUDE.base.md` estaba escrito para un mundo de un repositorio por módulo con `standards` como submódulo, mientras la decisión 004 y la estructura real son un monorepo. Es el hallazgo B-C04 del benchmark. **Este archivo fija la ruta única y correcta**; queda pendiente aplicarla en el repositorio y eliminar las dos rutas antiguas.
+> **Corrección pendiente.** Antes de esta especialización, el estándar se importaba desde tres rutas distintas en el mismo documento —`@../../docs/01-estandar/`, `@standards/` y `@docs/01-estandar/`— y `CLAUDE.base.md` estaba escrito para un mundo de un repositorio por módulo con `standards` como submódulo, mientras la decisión 004 y la estructura real son un monorepo. Es el hallazgo B-C04 del benchmark. **Este archivo fija la ruta única y correcta.** El procedimiento para aplicarla está en `especializaciones/main-brain-migracion.md`; hasta ejecutarlo, el hallazgo sigue abierto.
 
 ---
 

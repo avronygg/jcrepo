@@ -42,6 +42,7 @@ jobs:
             metodologia/DECISIONES.md \
             metodologia/ESTADO.md \
             especializaciones/main-brain.md \
+            especializaciones/main-brain-migracion.md \
             herramientas/validar.py
           do
             if [ ! -f "$f" ]; then

@@ -51,6 +51,6 @@ Está congelado el umbral, no el proyecto. `metodologia/DECLARACION_PILOTO.md` t
 
 ## Advertencia honesta
 
-Veintiocho documentos y cero proyectos ejecutados bajo la metodología.
+Veintinueve documentos y cero proyectos ejecutados bajo la metodología.
 
 Lo siguiente que aporte valor no es otro documento. Es la primera persona que lo use y diga qué le sobró. El registro de fricción existe exactamente para eso, y un registro de fricción vacío al cerrar el piloto no significa que no hubo fricción: significa que no se anotó.
